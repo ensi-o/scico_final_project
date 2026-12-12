@@ -21,11 +21,8 @@ FUNCTION NEWACC(CURNUM,ARR,OBJCOUNT)
      POS2 = ARR(I,3:5)
      DIFF = POS2 - POS1
      R = NORM2(DIFF)
-     PRINT "(3(G0,X),X,G0,X,G0)",DIFF,R,M2
 
      NEWACC(:) = NEWACC(:) + (G*M2)/((NORM2(DIFF))**3)*DIFF(:)
-     PRINT "(G0,X,G0,X,G0)",G,M2,G*M2
-     !PRINT "(3(G0,X))",NEWACC
      
    END IF 
  END DO
